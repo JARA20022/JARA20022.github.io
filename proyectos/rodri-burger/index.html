@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Rodri Burger | Burgers muy rockers</title>
+  <meta name="description" content="Conoce cada capa de La Mera Burger. Elige hamburguesas y bebidas, personaliza tu pedido y envíalo por WhatsApp.">
+  <meta name="theme-color" content="#100908">
+  <meta name="author" content="IRodrigo Jara">
+  <link rel="icon" href="img/rodri.png">
+  <link rel="preload" href="fonts/BarlowCondensed700.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="css/web.css">
+  <script defer src="js/carta.js"></script>
+  <script defer src="js/portada.js"></script>
+  <script defer src="js/vuelo.js"></script>
+  <script defer src="js/tienda.js"></script>
+</head>
+<body data-page="inicio">
+<svg width="0" height="0" aria-hidden="true" class="simbolos" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="bolt" viewBox="0 0 24 26"><path fill="currentColor" d="M14 0 2 15h8L6 26 23 9h-9l5-9z"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="bag" viewBox="0 0 24 24"><path d="M4 7h16l1 15H3L4 7zm4 2V6a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M4 2H8L10 8 7 10Q9 15 14 17L16 14 22 16V20Q22 23 17 22 5 19 2 7 1 2 4 2Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+</svg>
+<header>
+  <a class="logo" href="#inicio" aria-label="Rodri Burger, inicio"><img src="img/rodri.png" alt="Rodri Burger" fetchpriority="high"></a>
+  <nav id="nav" aria-label="Navegación principal">
+    <a href="#inicio">Inicio</a><a href="#burgers">Burgers</a><a href="#bebidas">Bebidas</a><a href="#contacto">Contacto</a>
+  </nav>
+  <div class="headerActions">
+    <a class="btn gold topWa" data-wa target="_blank" rel="noopener noreferrer" aria-label="Pedir por WhatsApp"><span><img class="wa" src="img/icono-whastapp.webp" alt="">Pedir por WhatsApp</span></a>
+    <button class="cartHead" aria-label="Mi pedido" data-bag><svg><use href="#bag"/></svg><b id="count" aria-hidden="true">0</b></button>
+    <button id="menuToggle" aria-label="Abrir menú" aria-controls="nav" aria-expanded="false"><i></i><i></i><i></i></button>
+  </div>
+</header>
+<main>
+  <section id="inicio" class="page" aria-label="Inicio">
+    <div class="frame">
+      <div class="intro">
+        <img class="sticker" src="img/hero-etiqueta.webp" alt="Burgers muy rockers">
+        <h1><img src="img/hero-titulo.webp" alt="La Mera Burger." fetchpriority="high"></h1>
+        <p>Pan artesanal, carne 100% de res y mucho sabor<br> para que cada mordida suene fuerte.</p>
+        <div class="ctas">
+          <a class="btn gold" href="#burgers"><span>Ver burgers <svg><use href="#arrow"/></svg></span></a>
+          <a class="btn outline" data-wa target="_blank" rel="noopener noreferrer"><span><img class="wa" src="img/icono-whastapp.webp" alt="">Pedir por WhatsApp</span></a>
+        </div>
+        <ul class="claims">
+          <li><img src="img/icono-res.webp" alt="">Carne<br>100% de res</li>
+          <li><img src="img/icono-pan.webp" alt="">Pan<br>artesanal</li>
+          <li><img src="img/icono-whastapp.webp" alt="">Pedidos por<br>WhatsApp</li>
+        </ul>
+      </div>
+      <div class="show" id="stack" aria-label="Capas de La Mera Burger">
+        <div class="blaze"><img src="img/hero-fuego.webp" alt=""></div>
+        <img class="table" src="img/hero-mesa.webp" alt="">
+      </div>
+      <svg id="wires" viewBox="0 0 1672 870" aria-hidden="true"></svg>
+      <div class="explorer">
+        <div id="ingredients" role="group" aria-label="Explorar los ingredientes"></div>
+        <div id="fact"></div>
+      </div>
+    </div>
+    <a class="floating" data-wa aria-label="Pedir por WhatsApp" target="_blank" rel="noopener noreferrer"><img src="img/icono-whastapp.webp" alt=""></a>
+  </section>
+
+  <section id="burgers" class="page catalog" hidden>
+    <div class="pageTitle"><h1>Nuestras <em>burgers</em></h1><a href="#bebidas">Ver bebidas <svg><use href="#arrow"/></svg></a></div>
+    <div class="grid" id="burgerGrid"></div>
+  </section>
+
+  <section id="bebidas" class="page catalog" hidden>
+    <div class="pageTitle"><h1>Bebidas <em>heladas</em></h1><a href="#burgers">Ver burgers <svg><use href="#arrow"/></svg></a></div>
+    <div class="grid" id="drinkGrid"></div>
+  </section>
+
+  <section id="contacto" class="page" hidden>
+    <div class="contactBox">
+      <div>
+        <p class="kicker"><svg><use href="#bolt"/></svg> Rodri Burger</p>
+        <h1>Hablemos <em>por WhatsApp</em></h1>
+        <p>Escríbenos para consultar la cobertura de reparto, el horario de atención o el estado de tu pedido.</p>
+        <a class="number" data-tel></a>
+        <div class="contactActions">
+          <a class="btn gold" id="inquiry" target="_blank" rel="noopener noreferrer"><span><img class="wa" src="img/icono-whastapp.webp" alt="">Abrir WhatsApp</span></a>
+          <a class="btn outline" data-tel><span><svg><use href="#phone"/></svg>Llamar</span></a>
+        </div>
+        <a class="textLink" href="#burgers">Ir a la carta <svg><use href="#arrow"/></svg></a>
+      </div>
+      <div class="contactPhoto" aria-hidden="true"><img src="img/hero-fuego.webp" alt=""><div class="photo"></div><img src="img/rodri.png" alt=""></div>
+    </div>
+  </section>
+</main>
+<div class="ticker" aria-hidden="true"><div></div></div>
+<footer>© 2026 · Desarrollado por <b>IRodrigo Jara</b> · Todos los derechos reservados</footer>
+<button class="bar" data-bag hidden><svg><use href="#bag"/></svg><span>Ver pedido</span><span id="barTotal"></span></button>
+<dialog id="detail" aria-labelledby="productName"></dialog>
+<dialog id="cart" aria-labelledby="cartTitle">
+  <div class="cartTitle"><h2 id="cartTitle">Mi <em>pedido</em></h2><button class="close" aria-label="Cerrar pedido" data-close>×</button></div>
+  <div id="lines"></div>
+  <div id="options">
+    <div class="more"><a href="#burgers">+ Burgers</a><a href="#bebidas">+ Bebidas</a></div>
+    <fieldset><legend>¿Cómo lo quieres?</legend>
+      <label><input type="radio" name="entrega" value="Delivery" checked> Delivery</label>
+      <label><input type="radio" name="entrega" value="Recojo"> Recojo</label>
+    </fieldset>
+    <label class="noteLabel" for="note">Notas para la cocina <small>(opcional)</small></label>
+    <textarea id="note" maxlength="280" placeholder="Ej. Salsas aparte"></textarea>
+    <div class="sum">Subtotal <b id="amount"></b></div>
+    <p class="hint" id="hint"></p>
+    <a class="btn gold send" target="_blank" rel="noopener noreferrer" id="send"><span><img class="wa" src="img/icono-whastapp.webp" alt="">Enviar pedido por WhatsApp</span></a>
+    <button id="clear">Vaciar pedido</button>
+  </div>
+</dialog>
+<div id="status" role="status" aria-live="polite"></div>
+<noscript>Activa JavaScript para ver la carta y preparar el pedido.</noscript>
+</body>
+</html>

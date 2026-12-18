@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Perú IRodrigo Fast · Hamburguesas y combos</title>
+<meta name="description" content="Descubre la Doble Brava, arma tu hamburguesa y acompáñala con papas y chicha morada. Elige delivery o recojo y pide por WhatsApp.">
+<meta name="theme-color" content="#fff6df">
+<link rel="icon" href="img/insignia.svg">
+<link rel="preload" href="fonts/Anton.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="img/brava.webp" as="image">
+<link rel="stylesheet" href="css/fast.css">
+<script src="js/carta.js" defer></script><script src="js/vuelo.js" defer></script><script src="js/fast.js" defer></script>
+</head>
+<body>
+<svg aria-hidden="true" style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="bag" viewBox="0 0 24 24"><path d="m4.5 7-1 14h17l-1-14Z"/><path d="M8 10V6a4 4 0 0 1 8 0v4"/></symbol>
+<symbol id="wsp" viewBox="0 0 24 24"><path d="M3.7 16.5a10 10 0 1 1 3.8 3.8L2 22Z"/><path stroke="none" fill="currentColor" d="M8 6.4c-.9.2-1.6 1.9-1.3 3.2.7 3.4 4.8 7.3 8.4 7.5 1.5.1 2.9-1.3 2.7-2.6-.1-.5-2.3-1.6-3-1.7-.6-.1-.8 1.4-1.5 1.4-1.6-.4-3.2-2.1-3.8-3.5-.1-.6 1.1-1.1 1-1.6l-1-2.3c-.2-.5-.7-.5-1.5-.4Z"/></symbol>
+<symbol id="flame" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M10 1c7 3 6 9 6 9 1.5-.6 2.5-2 2.9-3.4 6 10-1.1 16-5 16 3-3 1.5-5.4-1-8-.2 2-4.5 3.8-2.4 8C2.9 22.4.5 13.2 7 7c0 2.3.6 3.5 1.7 4.1C12 7.8 11.7 4.5 10 1Z"/></symbol>
+<symbol id="burger" viewBox="0 0 24 24"><path d="M2.5 10c.5-10 18.5-10 19 0Zm0 6.5h19c0 3-1.5 4.5-4 4.5h-11c-2.5 0-4-1.5-4-4.5ZM2 13q2 2 5 0t5 0 5 0 5 0M9 7h.3m4.4-1h.3"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+<symbol id="mas" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+<symbol id="menos" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+<symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+<symbol id="trash" viewBox="0 0 24 24"><path d="M3 6h18M6 7l1 14h10l1-14M9 6V3h6v3M10 10v7m4-7v7"/></symbol>
+<symbol id="menuIcon" viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20"/></symbol>
+<symbol id="destello" viewBox="0 0 32 32"><path d="M16 1Q17 15 31 16 17 17 16 31 15 17 1 16 15 15 16 1Z" fill="currentColor" stroke="none"/></symbol>
+</svg>
+<a class="skip" href="#menu">Saltar al menú</a>
+<header id="cabecera">
+ <div class="wrap bar">
+  <a class="logo" href="#inicio" aria-label="Perú IRodrigo Fast, inicio"><img src="img/insignia.svg" alt=""><div><small>PERÚ</small><strong>IRodrigo</strong><i>FAST</i></div></a>
+  <nav id="nav" aria-label="Navegación principal">
+    <a href="#inicio" aria-current="location">Inicio</a><a href="#menu">Menú</a><a href="#promos">Promos</a><a href="#nosotros">Nosotros</a><a href="#contacto">Contacto</a>
+  </nav>
+  <div class="tools">
+    <button class="build" data-build><svg><use href="#burger"/></svg>Arma tu burger</button>
+    <button class="cartHead pill" data-bag aria-label="Abrir mi pedido"><svg><use href="#bag"/></svg><span>Mi pedido</span><b id="count">0</b></button>
+    <button class="round" aria-expanded="false" aria-label="Abrir navegación" aria-controls="nav" id="hamb"><svg><use href="#menuIcon"/></svg></button>
+  </div>
+ </div>
+</header>
+<main>
+<section id="inicio" aria-label="Hamburguesas destacadas" aria-roledescription="carrusel">
+ <div class="sun"></div>
+ <div class="wrap escenario">
+  <div class="copy">
+   <div class="tag"><svg><use href="#flame"/></svg><span id="etiqueta">La favorita de la casa</span></div>
+   <h1><span id="linea1">Doble</span><strong id="linea2">Brava</strong>
+    <svg class="rayas" viewBox="0 0 75 65"><path d="M9 37 22 3 28 6 15 38ZM24 44 56 14 63 21 30 48ZM37 56 72 49 74 56 38 61Z"/></svg>
+    <svg class="trazo" viewBox="0 0 400 36" preserveAspectRatio="none"><path d="M3 26Q136 -4 388 9Q402 12 382 14Q148 12 17 33Z M126 30Q280 10 357 22Q298 21 120 35Z"/></svg>
+   </h1>
+   <p id="desc">Dos carnes a la plancha, doble cheddar, tocino crocante y nuestra salsa de ají amarillo.</p>
+  </div>
+  <div class="acciones">
+   <button class="pill rojo" id="pedir"><svg><use href="#bag"/></svg>Pedir ahora</button>
+   <a href="#menu" class="linkMenu">Ver menú</a>
+  </div>
+  <div class="visual" id="visual">
+   <div class="halo"></div>
+   <div class="nota"><span id="nota">¡Doble cheddar!</span><svg viewBox="0 0 110 65"><path d="M5 8Q7 60 101 49M84 36l19 13-20 10"/></svg></div>
+   <svg class="estrella e1"><use href="#destello"/></svg><svg class="estrella e2"><use href="#destello"/></svg>
+   <svg class="estrella e3"><use href="#destello"/></svg>
+   <div class="sombra"></div>
+   <button id="productoHero" aria-label="Personalizar Doble Brava"><img class="photo" id="principal" alt="Doble Brava" src="img/brava.webp" fetchpriority="high"></button>
+   <div class="precio"><span id="valorHero">S/ 24.90</span></div>
+   <div class="slides"><button class="round prev" aria-label="Hamburguesa anterior" id="prev"><svg><use href="#next"/></svg></button><div id="opciones"></div><button class="round" id="nextSlide" aria-label="Hamburguesa siguiente"><svg><use href="#next"/></svg></button></div>
+  </div>
+ </div>
+</section>
+<div class="banda" aria-hidden="true"><div id="cinta"></div></div>
+<section id="menu" class="wrap section">
+ <div class="title"><div><p class="kicker">La carta</p><h2>Elige tu <em>antojo</em></h2></div><button class="pill outline" data-build><svg><use href="#burger"/></svg>Arma tu burger</button></div>
+ <div id="filtros" role="group" aria-label="Filtrar productos"></div>
+ <div class="grid" id="productos"></div>
+</section>
+<section id="promos" class="section promociones">
+ <div class="wrap"><p class="kicker">Para compartir</p><h2>Combos <em>con todo</em></h2><div class="combos" id="combos"></div></div>
+</section>
+<section id="nosotros" class="wrap section historia">
+ <div class="parrilla"><img loading="lazy" src="img/plancha.webp" alt="Hamburguesas con cheddar fundido y panes tostándose a la plancha"><span>¡A la plancha!</span></div>
+ <div><p class="kicker">Perú IRodrigo Fast</p><h2>De la plancha<br><em>al barrio</em></h2>
+ <p>Nos gusta la hamburguesa con los bordes bien dorados, el pan tostado y un toque de ají amarillo. Y si hay papas al hilo y un huevo frito encima, mejor todavía.</p><p>Elige una de la carta o arma la tuya. Para acompañar, prueba la chicha morada o el maracuyá.</p>
+ <button class="pill" data-build><svg><use href="#burger"/></svg>Arma tu burger</button></div>
+</section>
+<section id="contacto" class="section ayuda"><div class="wrap faq">
+ <div><p class="kicker">Contacto</p><h2>¿Hablamos?</h2><p>Consulta la cobertura de delivery, los horarios y el punto de recojo en Lima.</p>
+ <a class="pill" data-wa target="_blank" rel="noopener"><svg><use href="#wsp"/></svg>Escribir por WhatsApp</a><p id="tel"></p></div>
+ <div class="preguntas">
+ <details><summary>¿Cómo confirmo mi pedido?</summary><p>Abre «Mi pedido», elige delivery o recojo y sigue a WhatsApp. Revisa el mensaje y envíalo. Por chat confirmaremos el total y la disponibilidad.</p></details>
+ <details><summary>¿Cuánto cuesta el delivery?</summary><p>Depende de tu zona. Comparte tu dirección al pedir y te confirmaremos la tarifa antes de preparar tu pedido. El subtotal de la web solo incluye los productos.</p></details>
+ <details><summary>¿Puedo cambiar los ingredientes?</summary><p>Sí. Pulsa una hamburguesa para quitar ingredientes o sumar extras. También puedes usar «Arma tu burger» para elegir la base desde cero.</p></details>
+ <details><summary>¿Hay una opción sin carne?</summary><p>Prueba la Verde, con quinua y palta. Si tienes una alergia o restricción alimentaria, consulta los ingredientes y la preparación por WhatsApp antes de pedir.</p></details>
+ </div>
+</div></section>
+</main>
+<footer><div class="wrap"><a href="#inicio" class="logoPie"><img src="img/insignia.svg" alt="">Perú IRodrigo Fast</a><span>© 2026 · Desarrollado por <b>IRodrigo Jara</b></span><a href="#inicio">Volver al inicio</a></div></footer>
+<a class="flotante" data-wa aria-label="Consultar por WhatsApp" target="_blank" rel="noopener"><svg><use href="#wsp"/></svg></a>
+<dialog id="editor" aria-labelledby="tituloEditor"><button class="round cerrar" data-close aria-label="Cerrar personalización"><svg><use href="#close"/></svg></button><form id="config"></form></dialog>
+<dialog id="carrito" aria-labelledby="tituloCarrito">
+ <div class="bolsaTop"><h2 id="tituloCarrito">Mi pedido</h2><button class="round" data-close aria-label="Cerrar carrito"><svg><use href="#close"/></svg></button></div>
+ <form id="checkout">
+  <div class="scroll"><div id="items"></div>
+  <div id="datos"><h3>¿Cómo lo recibes?</h3>
+   <div class="modo"><label><input type="radio" name="modo" value="Delivery" checked>Delivery</label><label><input type="radio" name="modo" value="Recojo">Recojo</label></div>
+   <label class="campo">Tu nombre<input name="nombre" autocomplete="given-name" required maxlength="65" placeholder="Escribe tu nombre"></label>
+   <label class="campo" id="campoDir">Dirección y distrito<input name="direccion" autocomplete="street-address" required maxlength="160" placeholder="Calle, número y distrito"></label>
+   <label class="campo">Comentario opcional<textarea name="extra" rows="2" maxlength="220" placeholder="Referencia, preferencias o consulta"></textarea></label>
+  </div></div>
+  <div id="confirmar"><div class="total">Subtotal <b id="subtotal">S/ 0.00</b></div><p id="aviso"></p><button type="submit" class="pill"><svg><use href="#wsp"/></svg>Continuar en WhatsApp</button></div>
+ </form>
+</dialog>
+<div class="aviso" id="toast" role="status"></div><div class="sr" id="live" aria-live="polite"></div>
+</body></html>

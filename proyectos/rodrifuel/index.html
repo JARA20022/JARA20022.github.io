@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RodriFuel — Suplementos y accesorios de gimnasio</title>
+<meta name="description" content="Explora los sabores de RodriFuel, elige el tamaño del envase y arma tu pedido por WhatsApp. Tienda de demostración.">
+<meta name="theme-color" content="#0c0c0d">
+<link rel="icon" href="marca.svg">
+<link rel="preload" as="font" href="media/Anton.ttf" type="font/ttf" crossorigin>
+<link rel="preload" as="image" href="media/choc.webp">
+<link rel="stylesheet" href="estilo.css">
+<script src="catalogo.js" defer></script>
+<script src="tienda.js" defer></script>
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="bag" viewBox="0 0 24 24"><path d="M4 7h16l1 14H3L4 7Zm4 2V6a4 4 0 0 1 8 0v3"/></symbol>
+<symbol id="off" viewBox="0 0 24 24"><path d="M11 4 5 9H2v6h3l6 5V4ZM16 10l5 5m-5 0 5-5"/></symbol>
+<symbol id="on" viewBox="0 0 24 24"><path d="M11 4 5 9H2v6h3l6 5V4Zm4 5q3 3 0 6m3-10q7 7 0 14"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+<symbol id="minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+<symbol id="left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+<symbol id="right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="truck" viewBox="0 0 24 24"><path d="M2 17V5h13v12H8m7-9h4l3 5v4h-2m-5 0h1M1 9h6m-6 3h4"/><circle cx="6" cy="17" r="2.2"/><circle cx="18" cy="17" r="2.2"/></symbol>
+<symbol id="wa" viewBox="0 0 24 24"><path d="M4 17a10 10 0 1 1 3.6 4L2 22l2-5Z"/><path fill="currentColor" stroke="none" d="M8 6.4c.6 0 .8 0 1.1.6l1.1 2.6c.2.5-.6 1.3-1 1.8.7 1.7 2.3 3 3.9 3.5.5-.5 1.1-1.6 1.6-1.5l2.5 1.2c.8.4.3 1.8-.1 2.3-.9 1.1-2.4 1.1-3.7.7C10 16.5 6 12.9 6 9.5c0-1.4.8-3.1 2-3.1Z"/></symbol>
+<symbol id="box" viewBox="0 0 24 24"><path d="m2 6 10-5 10 5v12l-10 5-10-5ZM2 6l10 5 10-5M12 11v12M7 3.5l10 5V13"/></symbol>
+<symbol id="zoom" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 6 6M7 10h6m-3-3v6"/></symbol>
+<symbol id="menu" viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h20"/></symbol>
+<symbol id="trash" viewBox="0 0 24 24"><path d="M3 6h18M5 6l1 15h12l1-15M9 6V3h6v3m-5 4v7m4-7v7"/></symbol>
+</svg>
+<header><div class="wrap bar">
+<a class="logo" href="#inicio"><i></i>RODRI<b>FUEL</b></a>
+<nav id="nav"><a href="#inicio" aria-current="location">Inicio</a><a href="#tienda">Tienda</a><a href="#preguntas">Preguntas</a><a href="#contacto">Contacto</a></nav>
+<div class="tools"><button class="icon" id="sound" aria-label="Activar sonido" aria-pressed="false"><svg><use href="#off"/></svg></button>
+<button id="cart" aria-label="Abrir carrito"><svg><use href="#bag"/></svg><span>Carrito</span><b id="count">0</b></button>
+<button class="icon" id="hamb" aria-label="Menú" aria-expanded="false" aria-controls="nav"><svg><use href="#menu"/></svg></button></div>
+</div></header>
+<main>
+<section id="inicio">
+<canvas aria-hidden="true" id="air"></canvas>
+<div class="wrap hero">
+<div class="intro">
+<p class="eyebrow"><i></i> Nutrición deportiva</p>
+<h1>Whey <em>Protein</em></h1>
+<p class="lead" id="lead"></p>
+</div>
+<div id="visual">
+<div class="halo"></div>
+<button id="product" aria-label="Ampliar vista del producto">
+<span id="size"><span id="float"><img id="jar" src="media/choc.webp" fetchpriority="high" alt="Whey Protein de chocolate" draggable="false"></span></span>
+<span class="zoom"><svg><use href="#zoom"/></svg></span>
+</button>
+<div class="slider"><button class="icon prev" aria-label="Producto anterior"><svg><use href="#left"/></svg></button><div><strong id="flabel">Chocolate</strong><span class="tracks"><i></i><i></i><i></i></span></div><button class="icon next" aria-label="Producto siguiente"><svg><use href="#right"/></svg></button></div>
+</div>
+<div class="order">
+<div class="opts"><h3>Sabor</h3><div class="row flavors" role="group" aria-label="Sabor"></div></div>
+<div class="opts"><h3>Presentación</h3><div class="row weights" role="group" aria-label="Presentación"></div></div>
+<div class="buy"><strong id="price" aria-live="polite"></strong><button class="cta" id="add"><svg><use href="#bag"/></svg> Agregar al carrito</button></div>
+</div>
+</div>
+</section>
+<div class="services"><div class="wrap">
+<div><svg><use href="#box"/></svg> <a href="#tienda">Ver todo el catálogo</a></div>
+<div><svg><use href="#truck"/></svg> Envío o recojo</div>
+<div><svg><use href="#wa"/></svg> Pedidos por WhatsApp</div>
+</div></div>
+<section id="tienda" class="wrap padded">
+<div class="catalogHead"><div><p class="eyebrow"><i></i> Tienda</p><h2>Todo para <em>entrenar</em></h2></div>
+<input type="search" id="search" aria-label="Buscar en la tienda" placeholder="Buscar productos…"></div>
+<div id="filters" role="group" aria-label="Categorías"></div><p id="results" role="status"></p>
+<div id="lineup"></div><p class="disclaimer">Catálogo de demostración. Productos y precios de referencia en soles.</p>
+</section>
+<section id="preguntas" class="wrap padded">
+<div><p class="eyebrow"><i></i> Ayuda</p><h2>Preguntas<br><em>frecuentes</em></h2></div>
+<div class="faqs">
+<details><summary>¿Cómo hago un pedido?</summary><p>Elige un producto y su presentación, añádelo al carrito y ajusta la cantidad. Al continuar verás un borrador en WhatsApp. Revísalo antes de enviarlo.</p></details>
+<details><summary>¿Puedo combinar distintos artículos?</summary><p>Sí. Agrega cada combinación por separado. En el carrito puedes modificar el sabor, la presentación o la talla sin tener que empezar de nuevo.</p></details>
+<details><summary>¿Cómo se coordina la entrega?</summary><p>Selecciona envío o recojo en tu carrito. Para un envío, indica tu distrito al conversar por WhatsApp. El costo y el horario se acuerdan por ese medio.</p></details>
+<details><summary>¿Puedo pagar desde la página?</summary><p>Esta es una tienda de demostración. Los precios son referenciales. La web no cobra ni solicita datos bancarios y puedes probar el carrito sin enviar el mensaje.</p></details>
+</div>
+</section>
+</main>
+<footer id="contacto"><div class="wrap">
+<a href="#inicio" class="logo"><i></i>RODRI<b>FUEL</b></a>
+<a id="contact" target="_blank" rel="noopener"><svg><use href="#wa"/></svg> Contactar por WhatsApp</a>
+<small>Demo · Desarrollado por IRodrigo Jara © 2026</small>
+</div></footer>
+<dialog id="detail" aria-label="Vista ampliada"><button class="icon close" aria-label="Cerrar vista"><svg><use href="#close"/></svg></button>
+<div class="big"><button class="icon prev" aria-label="Producto anterior"><svg><use href="#left"/></svg></button>
+<button id="inspect" aria-label="Alternar zoom" aria-pressed="false"><span id="art"></span></button>
+<button class="icon next" aria-label="Producto siguiente"><svg><use href="#right"/></svg></button></div>
+<div class="panel"><h3 id="detailName"></h3><p id="desc"></p><div class="row weights" role="group" aria-label="Selecciona una variante"></div>
+<button id="detailAdd" class="cta"></button></div></dialog>
+<dialog id="drawer" aria-labelledby="cartTitle">
+<div class="cartHead"><h2 id="cartTitle">Tu carrito</h2><button class="icon close" aria-label="Cerrar carrito"><svg><use href="#close"/></svg></button></div>
+<div id="lines"></div>
+<div id="bill"><div class="row delivery" role="group" aria-label="Modo de entrega"><button aria-pressed="true">Envío</button><button aria-pressed="false">Recojo</button></div>
+<div class="total">Subtotal <strong id="sum"></strong></div><p id="note"></p>
+<a class="cta" target="_blank" rel="noopener" id="checkout"><svg><use href="#wa"/></svg> Continuar por WhatsApp</a>
+<button class="more">Seguir comprando</button></div></dialog>
+<canvas id="sparks" aria-hidden="true"></canvas><div id="toast" role="status"></div>
+</body></html>

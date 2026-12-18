@@ -1,0 +1,112 @@
+/* Portada de la Costa Verde. El título, la navegación y las acciones son capas independientes. */
+.top{width:92.4%;max-width:2000px;margin:auto;position:relative}
+.brand img{width:clamp(36px,3vw,56px);margin:0}
+#header:not(.scrolled,.expanded){color:#fffdf6}
+#header:not(.scrolled,.expanded) nav a{color:inherit;text-shadow:0 1px 7px #2b150c70}
+#header:not(.scrolled,.expanded) nav a:after{background:#fff7e5}
+#header:not(.scrolled,.expanded) nav a[aria-current]:not(:hover):after{transform:scaleX(0)}
+#header:not(.scrolled,.expanded) .cv{border-color:#fff9e9d6;background:#2119090c}
+#header:not(.scrolled,.expanded) .cv:hover{background:#fff6e2;color:#241407}
+#header:not(.scrolled,.expanded) #theme:hover{color:#fff;background:#0003}
+[data-tema=claro] #header:is(.scrolled,.expanded) .brand img{filter:brightness(.13)}
+.top .cv{border-radius:100px;min-height:clamp(39px,2.55vw,50px);padding:0 1.25em;gap:.45em;font:500 clamp(.9rem,1.14vw,1.32rem) Inter,sans-serif}
+.top .cv svg{color:inherit;width:1.1em;height:1.1em}
+@media(min-width:941px){
+  nav{position:absolute;left:50%;translate:-50% 0;margin:0;gap:clamp(25px,3.4vw,70px)}
+  nav a{font:500 clamp(.91rem,1.16vw,1.32rem) Inter,system-ui;white-space:nowrap}
+  .top .tools{gap:clamp(7px,.7vw,16px)}
+}
+#inicio{position:relative;height:100vh;height:100svh;min-height:560px;max-height:1280px;overflow:hidden;background:#533a2a;color:#fffdf7;isolation:isolate;container-type:size}
+.escena,.siluetas,.escena:after,.paisaje,.rotulo,.nombre{position:absolute}
+.escena{inset:0;z-index:-1;transition:transform .25s ease-out;pointer-events:none}
+.siluetas{width:0;height:0;overflow:hidden}
+.paisaje{display:block;left:50%;translate:-50% 0;top:0;height:100%;width:100%;width:max(100%,145cqh)}
+.paisaje img{width:100%;height:100%;object-fit:fill}
+.primerPlano{clip-path:url(#silueta)}
+.escena:after{content:"";inset:0;background:linear-gradient(0deg,#0704008c,transparent 32%),linear-gradient(180deg,#17101d4f,transparent 17%),radial-gradient(ellipse 42% 30% at 1% 85%,#0906004f,transparent)}
+.rotulo{color:#fff3d8;left:18.7%;width:62.6%;height:32.65%;top:16.45%;transition:transform .63s ease-out}
+.rotulo span{display:block;position:absolute;bottom:calc(100% + 2.4cqh);text-align:center;width:100%;text-transform:uppercase;letter-spacing:.56em;text-indent:.56em;font:500 clamp(12px,1.06vw,23px)/1.2 Inter;color:#fffcf2;text-shadow:0 1px 8px #25160544}
+.rotulo i{font-style:normal;margin-inline:1.05em}
+.rotulo .nombre{inset:0;height:100%;width:100%;fill:currentColor;stroke:none}
+.presentacion{width:92.4%;max-width:2000px;position:absolute;bottom:6%;left:50%;transform:translateX(-50%);display:flex;align-items:end;justify-content:space-between;gap:15px;text-shadow:0 2px 10px #0b0604ad}
+.bioInicio h1{font:700 clamp(1.75rem,2.24vw,3rem)/1.12 Sora,sans-serif;letter-spacing:-.045em}
+.bioInicio p{margin:.5em 0 1.35em;font:400 clamp(1rem,1.22vw,1.55rem)/1.46 Inter,sans-serif}
+.acciones,.acciones a,.redes,.redes a,.ubicacion{display:flex;align-items:center}
+.acciones{gap:clamp(25px,2.85vw,64px);font-size:clamp(1rem,1.24vw,1.6rem)}
+.acciones a{gap:.5em;white-space:nowrap;line-height:1.2;font-weight:500;transition:background .3s,transform .3s}
+.acciones a:first-child{padding:.62em 1.65em;font:700 .955em/1.25 Sora,sans-serif;letter-spacing:-.03em;border-radius:99px;background:#fff2d8;color:#1d150d;text-shadow:none}
+.acciones a:last-child{border-bottom:1px solid currentColor;padding-block:.15em}
+.acciones a svg{width:1.1em;height:1.1em;transition:transform .3s}
+.acciones a:hover,.redes a:hover{transform:translateY(-3px)}
+.acciones a:hover svg{transform:translate(2px,-2px)}
+.acciones a:first-child:hover{background:#fffcf6}
+.derecha{display:grid;justify-items:end;gap:clamp(19px,3vh,42px);margin-bottom:.35vw}
+.ubicacion{font:600 clamp(1.04rem,1.29vw,1.6rem) Sora;letter-spacing:-.025em;gap:.4em}
+.ubicacion svg{width:1.22em;height:1.22em}
+.redes{gap:clamp(16px,1.7vw,38px)}
+.redes a{width:clamp(28px,2.15vw,44px);aspect-ratio:1;justify-content:center;transition:transform .2s}
+.redes a img{width:90%;filter:brightness(0) invert(1)}
+.redes svg{width:100%;height:100%}
+@media(min-aspect-ratio:2/1){
+  .paisaje{height:115%;top:-6.25%}
+  .rotulo{width:56%;left:22%;top:18%;height:31%}
+  .rotulo span{font-size:clamp(12px,1.95cqh,20px)}
+}
+@media(max-aspect-ratio:8/5){
+  .rotulo{width:71%;left:14.5%;height:30.4%;top:18.4%}
+}
+@media(max-aspect-ratio:13/10){
+  .rotulo{width:81%;left:9.5%;height:28%;top:20.5%}
+  .rotulo span{font-size:clamp(12px,1.4vw,20px)}
+}
+@media(max-aspect-ratio:9/10){
+  .paisaje{top:-12%;width:100%;width:max(100%,49cqh);height:112%}
+  .primerPlano{clip-path:url(#siluetaVertical)}
+  .rotulo{width:88%;left:6%;top:22.7%;height:20.7%}
+  .rotulo span{font-size:clamp(10px,2.3vw,16px);letter-spacing:.45em}
+  .escena:after{background:linear-gradient(0deg,#090602d4,transparent 40%),linear-gradient(180deg,#21120f35,transparent 16%)}
+}
+@media(max-width:940px){
+  .top .tools{gap:9px}
+  .top .cv{font-size:.84rem}
+  .bioInicio h1{font-size:clamp(1.55rem,3.65vw,2rem)}
+  .bioInicio p,.acciones{font-size:clamp(.88rem,2vw,1.1rem)}
+}
+@media(max-width:700px){
+  .top{width:90%}.top .tools{gap:5px}
+  .top .cv{font-size:.78rem;min-height:36px;padding:0 1em}.brand img{width:33px}
+  .presentacion{width:89%;display:grid;bottom:max(4.5%,env(safe-area-inset-bottom));gap:clamp(17px,3vh,26px)}
+  .bioInicio h1{font-size:clamp(1.33rem,6.3vw,2rem)}
+  .bioInicio p{font-size:clamp(.8rem,3.55vw,1rem);line-height:1.55;margin:.55em 0 1.3em}
+  .acciones{gap:7vw;font-size:clamp(.87rem,3.75vw,1rem)}
+  .acciones a:first-child{min-height:44px;padding:.55em 1.35em}
+  .acciones a:last-child{min-height:35px}
+  .derecha{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:0}
+  .redes{gap:16px;order:-1}.redes a{width:27px;height:32px}
+  .ubicacion{font-size:.84rem;font-weight:500}
+}
+@media(max-height:735px) and (min-aspect-ratio:901/1000){
+  :root{--header:64px}
+  .rotulo{top:20%;height:29%}
+  .bioInicio p{margin:.4em 0 .8em}
+  .bioInicio h1{font-size:clamp(1.45rem,2.15vw,2rem)}
+  .bioInicio p,.acciones{font-size:clamp(.875rem,1.12vw,1.1rem)}
+}
+@media(max-height:590px) and (orientation:landscape){
+  #inicio{min-height:460px}
+  :root{--header:54px}
+  .rotulo{top:21%;height:27%}
+  .rotulo span{font-size:10px;bottom:calc(100% + 1.65cqh)}
+  .presentacion{bottom:4.5%;gap:8px;display:flex}
+  .derecha{display:grid;gap:10px}.ubicacion{font-size:.8rem}
+  .bioInicio h1{font-size:1.36rem}
+  .bioInicio p,.acciones{font-size:.81rem}
+}
+@media(max-height:680px) and (orientation:portrait){
+  #inicio{min-height:610px}
+  .presentacion{gap:12px;bottom:3.5%}
+  .bioInicio p{margin:.3em 0 .8em}
+}
+@media(prefers-reduced-motion:reduce){.escena,.rotulo{transition:none}}
+@media(min-width:941px) and (max-width:1090px){nav{gap:2.25vw;left:47%}.top .cv{font-size:.82rem}}
+@media(max-aspect-ratio:9/10) and (min-width:700px){.paisaje{height:135%;top:-23%}.rotulo{top:20%;height:23%}}

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fff4ee">
+  <meta name="description" content="Tapioca Boba Love en Cárdenas. Elige tu bebida helada con tapioca y perlas explosivas y pídela por WhatsApp para recoger o a domicilio.">
+  <meta name="author" content="IRodrigo Jara">
+  <title>Tapioca Boba Love | Perlas que enamoran</title>
+  <link rel="icon" href="assets/img/icono-fresa.webp">
+  <link rel="preload" href="assets/fonts/Fredoka-700.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/img/hero-producto-mora.webp" as="image">
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/config.js" defer></script>
+  <script src="js/bebidas.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <svg aria-hidden="true" width="0" height="0" style="position:absolute" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="corazon" viewBox="0 0 32 32"><path fill="currentColor" d="M16 29C12 26 2 19 2 11A7.6 7.6 0 0 1 16 7 7.6 7.6 0 0 1 30 11C30 18 20 26 16 29Z"/></symbol>
+    <symbol id="brillo" viewBox="0 0 32 32"><path fill="currentColor" d="M16 0Q18 14 32 16Q18 18 16 32Q14 18 0 16Q14 14 16 0"/></symbol>
+    <symbol id="flecha" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" stroke="currentColor" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+  <main class="inicio" id="inicio">
+    <div class="lienzo">
+      <header>
+        <a class="marca" href="#inicio" aria-label="Tapioca Boba Love, inicio"><img src="assets/img/logo.webp" alt="Tapioca Boba Love"></a>
+        <nav aria-label="Principal">
+          <a href="#inicio" aria-current="page">Inicio</a>
+          <button data-abrir="sabores">Sabores</button>
+          <button data-abrir="nosotros">Nosotros</button>
+          <button data-abrir="contacto">Contacto</button>
+        </nav>
+        <a class="boton oscuro pedido" target="_blank" rel="noopener noreferrer"><img src="assets/img/icono-whastapp-superior.webp" alt="">Pedir por WhatsApp</a>
+        <button data-abrir="menu" class="hamburguesa" aria-label="Abrir menú" aria-haspopup="dialog"><span></span><span></span><span></span></button>
+      </header>
+      <div class="texto">
+        <p class="etiqueta"><svg aria-hidden="true"><use href="#corazon"/></svg>Perlas explosivas · Cárdenas</p>
+        <h1>Perlas que <strong>enamoran.</strong></h1>
+        <svg class="onda" aria-hidden="true" viewBox="0 0 530 24" fill="none"><path stroke="#ffd97a" stroke-width="4.5" stroke-linecap="round" d="M3 13Q45 0 89 12T177 12T265 12T353 12T441 12T527 11"/></svg>
+        <p class="bajada">Tapioca, perlas explosivas y bebidas heladas<br>para que cada sorbo sea inolvidable.</p>
+        <div class="acciones">
+          <button class="boton rosa" data-abrir="sabores">Ver sabores<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12H20M13 5l7 7-7 7" stroke="currentColor" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <a class="boton claro pedido" target="_blank" rel="noopener noreferrer"><img src="assets/img/icono-whatsapp-titulo.webp" alt="">Pedir por WhatsApp</a>
+        </div>
+        <ul class="servicios">
+          <li><img src="assets/img/icono-domicilio.webp" alt="">Servicio a domicilio</li>
+          <li><img src="assets/img/icono-recoger.webp" alt="">También para recoger</li>
+          <li><img src="assets/img/icono-horario.webp" alt="">12:00 a 20:30 h</li>
+        </ul>
+      </div>
+      <div id="escena" aria-hidden="true"></div>
+      <section id="selector" aria-label="Elige tu sabor" aria-roledescription="carrusel">
+        <h2><svg aria-hidden="true"><use href="#corazon"/></svg>Elige tu sabor</h2>
+        <button class="paso" id="anterior" aria-label="Sabor anterior"><svg aria-hidden="true"><use href="#flecha"/></svg></button>
+        <div id="opciones"></div>
+        <button class="paso" id="siguiente" aria-label="Sabor siguiente"><svg aria-hidden="true"><use href="#flecha"/></svg></button>
+        <div id="puntos" aria-hidden="true"></div>
+      </section>
+    </div>
+    <a class="flotante pedido" target="_blank" rel="noopener noreferrer" aria-label="Pedir por WhatsApp"><img alt="" src="assets/img/icono-whastapp-superior.webp"></a>
+    <div class="cinta" aria-hidden="true"><div class="pista"></div></div>
+  </main>
+  <footer>© 2026 · Desarrollado por <b>IRodrigo Jara</b> · Todos los derechos reservados</footer>
+
+  <dialog id="ventana" aria-labelledby="titulo-panel">
+    <button id="cerrar" aria-label="Cerrar">×</button>
+    <h2 id="titulo-panel"></h2>
+    <div id="menu" hidden>
+      <button id="volver">Inicio</button>
+      <button data-abrir="sabores">Sabores</button>
+      <button data-abrir="nosotros">Nosotros</button>
+      <button data-abrir="contacto">Contacto</button>
+    </div>
+    <div id="sabores" hidden><div id="lista"></div></div>
+    <div id="nosotros" hidden>
+      <img class="logo-panel" src="assets/img/logo.webp" alt="Tapioca Boba Love">
+      <p>En Tapioca Boba Love preparamos bebidas heladas con tapioca y perlas explosivas en Cárdenas.</p>
+      <p>Elige entre cinco sabores y haz tu pedido para recoger o recibir a domicilio.</p>
+      <button class="enlace" data-abrir="sabores">Ver sabores</button>
+    </div>
+    <div id="contacto" hidden>
+      <p><b>WhatsApp</b><br><a id="telefono" class="pedido" target="_blank" rel="noopener noreferrer"></a></p>
+      <p><b>Horario de atención</b><br>12:00 a 20:30 h</p>
+      <p><b>Cárdenas</b><br>Servicio a domicilio y pedidos para recoger.</p>
+    </div>
+    <a class="pedido confirmar" target="_blank" rel="noopener noreferrer"><img alt="" src="assets/img/icono-whastapp-superior.webp"><span>Pedir por WhatsApp</span></a>
+  </dialog>
+  <noscript>Activa JavaScript para explorar los sabores y hacer tu pedido.</noscript>
+</body>
+</html>

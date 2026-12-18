@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffbfd2">
+<title>RodriShakes · Milkshakes, frappés y batidos</title>
+<meta name="description" content="Elige un milkshake, un frappé o un batido en RodriShakes. Personaliza tu bebida y prepara tu pedido por WhatsApp en Lima.">
+<link rel="icon" href="img/icono.svg"><link rel="preload" href="img/fresa.webp" as="image">
+<link rel="stylesheet" href="css/estilo.css">
+<script src="js/carta.js" defer></script><script src="js/efectos.js" defer></script><script src="js/vaso.js" defer></script><script src="js/app.js" defer></script>
+</head>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="zoom" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.6"/><path d="m16 16 5 5M7 10.5h7m-3.5-3.5v7"/></symbol>
+<symbol id="tick" viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></symbol>
+<symbol id="bag" viewBox="0 0 24 24"><path d="M2 10h20l-2.6 10H4.6zM4 10l5-7m11 7-5-7M9.5 13.5v3m5-3v3"/></symbol>
+<symbol id="fav" viewBox="0 0 24 24"><path d="M20.7 5.3c-2.3-2.4-6.1-2.5-8.7.6C9.4 2.8 5.6 2.9 3.3 5.3.4 8.4 2.2 13 5.4 16l6.6 5 6.6-5c3.2-3 5-7.6 2.1-10.7Z"/></symbol>
+<symbol id="cup" viewBox="0 0 24 24"><path d="M5 10h14l-2 12H7zm2 0a5 5 0 1 1 10 0M4 10h16M13 5l2-4h3"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+<symbol id="minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="menuIcon" viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h20"/></symbol>
+<symbol id="star" viewBox="0 0 32 32"><path d="M16 0Q18 14 32 16Q18 18 16 32Q14 18 0 16Q14 14 16 0" fill="currentColor" stroke="none"/></symbol>
+<symbol id="tune" viewBox="0 0 24 24"><path d="M3 7h3m5 0h10M3 17h10m5 0h3"/><circle cx="8.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></symbol>
+<symbol id="whats" viewBox="0 0 24 24"><path d="M4 17a10 10 0 1 1 3.3 3.6L2 22z"/><path fill="currentColor" stroke="none" d="M8.6 6.4c-.7-.1-2 1-2 2.5 0 3.3 4.4 8.1 8.5 8.2 1.3 0 2.5-.9 2.6-2.2 0-.4-.3-.6-.5-.7l-2.5-1.1c-.6-.3-1.3 1.3-1.7 1.2-1.5-.6-3.1-2.1-3.7-3.5-.2-.4 1.2-1.1 1.1-1.6l-1-2.3c-.2-.4-.4-.5-.8-.5Z"/></symbol>
+</svg>
+<a href="#carta" class="skip">Saltar a la carta</a>
+<header><div class="wrap bar">
+<a class="logo" href="#inicio">RodriShakes<svg><use href="#star"/></svg><svg><use href="#star"/></svg></a>
+<nav id="links" aria-label="Principal"><a href="#inicio">Inicio</a><a href="#carta">Carta</a><a href="#combos">Combos</a><a href="#contacto">Contacto</a></nav>
+<div class="actions">
+<button class="circle" id="likes" aria-label="Ver favoritos"><svg><use href="#fav"/></svg></button>
+<button class="pill" id="basket"><svg><use href="#bag"/></svg><span>Mi canasta</span><b id="count">0</b></button>
+<button class="circle" id="toggle" aria-expanded="false" aria-label="Abrir navegación" aria-controls="links"><svg><use href="#menuIcon"/></svg></button>
+</div></div></header>
+<main>
+<section id="inicio" aria-label="Bebidas destacadas">
+<div class="wrap hero">
+<div class="intro">
+<div id="type"></div>
+<h1><span id="topName">Fresa</span><br><span id="lowName">Crunch</span>
+<svg viewBox="0 0 90 74" aria-hidden="true"><path d="M9 66C-8 23 10 4 26 17c8 7 7 14 8 18C45-6 85-5 74 23 64 49 27 51 9 66Z"/><path d="M19 54q13-10 29-14"/></svg>
+</h1>
+</div>
+<div class="order">
+<p id="desc"></p>
+<div class="row options"><div id="sizes" class="row" role="group" aria-label="Tamaño en onzas"></div><button id="custom"><svg><use href="#tune"/></svg>Personalizar</button></div>
+<div class="row buy">
+<button id="add" class="pill"><svg><use href="#bag"/></svg>Agregar <span id="cost"></span></button>
+<button id="love" class="circle" aria-label="Guardar bebida en favoritos"><svg><use href="#fav"/></svg></button>
+</div>
+</div>
+<div id="studio">
+<div id="scene">
+<div class="glow"></div><img class="splash" alt="" src="img/ola.webp">
+<div class="shadow"></div>
+<button id="drink" aria-label="Toca el vaso para hacer estallar los ingredientes"><img src="img/fresa.webp" alt="Fresa Crunch" draggable="false"></button>
+<div id="pieces" aria-hidden="true"></div>
+<svg class="spark s1"><use href="#star"/></svg><svg class="spark s2"><use href="#star"/></svg><svg class="spark s3"><use href="#star"/></svg>
+<div class="tip">¡Tócame!<svg viewBox="0 0 104 66"><path d="M93 57C110 27 75 6 64 28 51 54 102 56 74 27 57 10 38 8 8 17M28 3 7 17l21 10"/></svg></div>
+</div>
+</div>
+<div id="rail" aria-label="Cambiar de bebida">
+<button class="circle" id="prev" aria-label="Bebida anterior"><svg><use href="#arrow"/></svg></button><div id="thumbs"></div>
+<button class="circle" id="next" aria-label="Bebida siguiente"><svg><use href="#arrow"/></svg></button>
+</div>
+</div>
+<svg class="wave" viewBox="0 0 1440 104" preserveAspectRatio="none"><path d="M0 45C151 117 269 0 433 25S701 129 906 49s342 72 534-40v96H0Z"/></svg>
+</section>
+<section id="carta" class="wrap section">
+<div class="head"><h2>La carta<span>.</span></h2><div id="filters" role="group" aria-label="Categorías de la carta"></div></div>
+<div class="grid" id="catalog"></div>
+</section>
+<section id="combos" class="wrap section"><h2>Para compartir<span>.</span></h2><div id="packs"></div></section>
+<section id="contacto"><div class="wrap contact">
+<div><h2>¿Hacemos un pedido?</h2><p>Escríbenos para consultar la cobertura de delivery o el punto de recojo en Lima.</p></div>
+<a class="pill" id="chat" rel="noopener" target="_blank"><svg><use href="#whats"/></svg>Hablar por WhatsApp</a></div>
+<footer class="wrap"><a class="logo" href="#inicio">RodriShakes</a><span>© 2026 · Desarrollado por <strong>IRodrigo Jara</strong></span><a href="#inicio">Volver arriba ↑</a></footer>
+</section>
+</main>
+<dialog id="details" aria-labelledby="dTitle"><button class="circle x" data-close aria-label="Cerrar personalización"><svg><use href="#close"/></svg></button><form id="builder"></form></dialog>
+<dialog id="closeup" aria-labelledby="bigName">
+<button type="button" class="circle x" data-close aria-label="Cerrar ampliación"><svg><use href="#close"/></svg></button>
+<div class="enlarged"><canvas width="800" height="1100" role="img"></canvas></div>
+<div class="bigInfo"><h2 id="bigName"></h2><p id="bigDesc"></p>
+<div class="row"><button type="button" class="compare" id="compare">Ver sin extras</button><button type="button" class="pill" data-close>Volver a personalizar</button></div></div>
+</dialog>
+<dialog id="drawer" aria-labelledby="drawerTitle">
+<div class="row drawerHead"><h2 id="drawerTitle">Mi canasta</h2><button class="circle" data-close aria-label="Cerrar"><svg><use href="#close"/></svg></button></div>
+<form id="orderForm">
+<div class="scroll"><div id="lines"></div>
+<div id="delivery"><h3>¿Cómo lo recibes?</h3>
+<div class="types"><label><input checked type="radio" name="method" value="Delivery">Delivery</label><label><input type="radio" name="method" value="Recojo">Recojo</label></div>
+<label class="field">Nombre<input name="name" maxlength="65" required autocomplete="given-name" placeholder="Tu nombre"></label>
+<label class="field" id="address">Dirección y distrito<input name="where" maxlength="150" required autocomplete="street-address" placeholder="Calle, número y distrito"></label>
+<label class="field">Nota opcional<textarea name="note" maxlength="180" rows="2" placeholder="Indicaciones para tu pedido"></textarea></label>
+</div></div>
+<div id="confirm"><div class="row"><strong>Subtotal</strong><strong id="sum"></strong></div><p id="fee"></p><button class="pill"><svg><use href="#whats"/></svg>Continuar en WhatsApp</button></div>
+</form>
+</dialog>
+<canvas id="fx" aria-hidden="true"></canvas><div id="toast" role="status"></div><div id="live" class="sr" aria-live="polite"></div>
+</body></html>

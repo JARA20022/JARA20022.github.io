@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fffbf1">
+<title>Recreo IRodrigo · Cocina peruana</title>
+<meta name="description" content="Explora los sabores de la costa, sierra y selva del Perú. Elige tu porción, añade acompañamientos y pide por WhatsApp en Recreo IRodrigo.">
+<link rel="icon" href="img/icono.svg"><link rel="preload" as="image" href="img/escena/a0.webp">
+<link rel="stylesheet" href="css/estilo.css">
+<script src="js/carta.js" defer></script><script src="js/efectos.js" defer></script><script src="js/escena.js" defer></script><script src="js/app.js" defer></script>
+<link rel="stylesheet" href="css/escena.css">
+</head>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="zoom" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.6"/><path d="m16 16 5 5M7 10.5h7m-3.5-3.5v7"/></symbol>
+<symbol id="tick" viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></symbol>
+<symbol id="bag" viewBox="0 0 24 24"><path d="M2 10h20l-2.6 10H4.6zM4 10l5-7m11 7-5-7M9.5 13.5v3m5-3v3"/></symbol>
+<symbol id="fav" viewBox="0 0 24 24"><path d="M20.7 5.3c-2.3-2.4-6.1-2.5-8.7.6C9.4 2.8 5.6 2.9 3.3 5.3.4 8.4 2.2 13 5.4 16l6.6 5 6.6-5c3.2-3 5-7.6 2.1-10.7Z"/></symbol>
+<symbol id="cup" viewBox="0 0 24 24"><path d="M5 10h14l-2 12H7zm2 0a5 5 0 1 1 10 0M4 10h16M13 5l2-4h3"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+<symbol id="minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="menuIcon" viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h20"/></symbol>
+<symbol id="star" viewBox="0 0 32 32"><path d="M16 0Q18 14 32 16Q18 18 16 32Q14 18 0 16Q14 14 16 0" fill="currentColor" stroke="none"/></symbol>
+<symbol id="tune" viewBox="0 0 24 24"><path d="M3 7h3m5 0h10M3 17h10m5 0h3"/><circle cx="8.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></symbol>
+<symbol id="whats" viewBox="0 0 24 24"><path d="M4 17a10 10 0 1 1 3.3 3.6L2 22z"/><path fill="currentColor" stroke="none" d="M8.6 6.4c-.7-.1-2 1-2 2.5 0 3.3 4.4 8.1 8.5 8.2 1.3 0 2.5-.9 2.6-2.2 0-.4-.3-.6-.5-.7l-2.5-1.1c-.6-.3-1.3 1.3-1.7 1.2-1.5-.6-3.1-2.1-3.7-3.5-.2-.4 1.2-1.1 1.1-1.6l-1-2.3c-.2-.4-.4-.5-.8-.5Z"/></symbol>
+<symbol id="Costa" viewBox="0 0 32 32"><path d="M9 18a7 7 0 0 1 14 0M16 3v4M5 7l3 3m19-3-3 3M2 15l3 1m25-1-3 1M2 21q4-4 8 0t8 0 8 0q2 2 4 1M2 27q4-4 8 0t8 0 8 0q2 2 4 1"/></symbol>
+<symbol id="Sierra" viewBox="0 0 32 32"><path d="M1 26 12 6l11 20H1Zm16-11 5-7 9 18h-8M8 14l4 3 4-3m4-2 3 3 2-2"/></symbol>
+<symbol id="Selva" viewBox="0 0 32 32"><path d="M12 29q6-6 4-17 5 9 1 17M16 12Q10 2 3 10q6-1 13 2Q4 10 4 21q4-6 12-9Q18 2 28 6q-7 2-12 6 10-4 14 6-8-5-14-6Q15 4 10 3M5 29h21"/></symbol>
+<symbol id="Todos" viewBox="0 0 24 24"><path d="M2 18a10 10 0 0 1 20 0M1 19h22M9 5h6m-3 0v3M6 15l2-2"/></symbol>
+<symbol id="Entradas" viewBox="0 0 24 24"><path d="M2 12q3 12 16 8l4-8zM4 12q-4-7 3-6 3-6 8 0 6-2 5 6M9 8l3 4 4-3"/></symbol>
+<symbol id="Sopas" viewBox="0 0 24 24"><path d="M2 12h20c-2 10-17 12-20 0m5-3Q5 7 7 4m5 5q-2-2 0-6m5 6q-2-2 0-5M8 21h8"/></symbol>
+<symbol id="Postres" viewBox="0 0 24 24"><path d="M2 12 17 5q5 2 5 7v8H2zm0 0h20M2 16h20"/><circle cx="10" cy="5" r="2.5"/></symbol>
+<symbol id="Bebidas" viewBox="0 0 24 24"><path d="M4 6h16l-3 16H7zM6 11h12m-6 0 3-9h5"/></symbol>
+<symbol id="find" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
+<symbol id="go" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+</svg>
+<a class="skip" href="#carta">Saltar a la carta</a>
+<header><div class="wrap bar">
+<a class="logo" href="#inicio"><img src="img/icono.svg" alt=""><span><small>Recreo</small>IRodrigo</span></a>
+<nav id="links" aria-label="Principal"><a href="#inicio">Inicio</a><a href="#carta">Nuestra carta</a><a href="#cocina">Nuestra cocina</a><a href="#contacto">Contacto</a></nav>
+<div class="actions">
+<button class="circle" id="likes" aria-label="Ver favoritos"><svg><use href="#fav"/></svg></button>
+<button class="pill" id="basket"><svg><use href="#bag"/></svg><span>Mi pedido</span><b id="count">0</b></button>
+<button class="circle" id="toggle" aria-expanded="false" aria-label="Abrir navegación" aria-controls="links"><svg><use href="#menuIcon"/></svg></button>
+</div></div></header>
+<main>
+<section id="inicio" aria-label="Especialidades por región">
+<div class="bosque"></div>
+<canvas id="aire" aria-hidden="true"></canvas>
+<div class="wrap hero">
+ <div id="story">
+  <div class="eyebrow" id="region"></div><h1></h1>
+  <p id="desc"></p>
+ </div>
+ <div class="centro">
+  <div id="escena">
+   <div class="sombra"></div>
+   <div class="capa">
+    <div class="fondo-vuelo" aria-hidden="true"></div>
+    <button id="dish" aria-label="Explorar ingredientes"><img src="img/escena/a0.webp" fetchpriority="high" alt=""><img src="img/escena/a0.webp" alt=""></button>
+    <div class="vapor" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <div class="vuelo" aria-hidden="true"></div>
+   </div>
+   <div id="servido"></div>
+   <div class="notas" aria-hidden="true"></div>
+  </div>
+  <button id="explorar"><svg><use href="#zoom"/></svg><span>Ver ingredientes</span></button>
+ </div>
+ <div id="adicionales">
+  <h2>Dale tu toque</h2>
+  <div id="extras"></div>
+ </div>
+ <div class="personaliza">
+  <div id="porciones" role="group" aria-label="Elige tu porción"></div>
+  <div class="actions">
+   <button id="custom" class="pill"><svg><use href="#bag"/></svg>Agregar <span id="cost"></span></button>
+   <button class="circle" id="favorita"><svg><use href="#fav"/></svg></button>
+  </div>
+ </div>
+ <div class="slider row">
+  <div class="row arrows">
+   <button class="circle" id="prev" aria-label="Plato anterior"><svg><use href="#go"/></svg></button>
+   <button id="next" class="circle" aria-label="Siguiente plato"><svg><use href="#go"/></svg></button>
+   <div class="row tracking"><b id="number">01</b><div><i></i></div>03</div>
+  </div>
+  <div class="row" id="regions" aria-label="Elige una región"></div>
+  <button id="movimiento" class="circle"></button>
+ </div>
+</div></section>
+<div class="cinta" aria-hidden="true"><div></div></div>
+<section id="carta" class="wrap">
+<div class="row head"><h2>Nuestra <em>carta</em><svg viewBox="0 0 32 32" aria-hidden="true"><path d="m4 14 5-11m3 16L25 8m-8 18 11-1"/></svg></h2>
+<label class="search row"><svg><use href="#find"/></svg><input type="search" id="buscar" placeholder="Buscar en la carta" aria-label="Buscar en la carta"></label></div>
+<div id="filters" role="group" aria-label="Categoría"></div>
+<div id="catalog"></div>
+<div id="nothing" hidden><h3>No encontramos ese sabor</h3><button class="pill" data-filter="Todos">Ver toda la carta</button></div>
+</section>
+<section id="cocina"><div class="wrap cocina">
+<div class="vista"><img src="img/costa.webp" loading="lazy" alt="Ceviche de pescado" class="visible"><img src="img/sierra.webp" alt="Pachamanca a la olla" loading="lazy"><img src="img/selva.webp" loading="lazy" alt="Juane servido sobre hoja de bijao con plátano frito"><div class="fotos"></div></div>
+<div><span class="eyebrow">Nuestra cocina</span><h2>Tres regiones,<br><em>una mesa.</em></h2>
+<p>En Recreo IRodrigo, el limón y el ají limo del ceviche se encuentran con el huacatay de la pachamanca y el aroma del bijao que envuelve cada juane.</p>
+<p>¿Te provoca un caldo para empezar? Prueba el patachi de trigo o el mondongo con mote.</p>
+<a class="pill" href="#carta" data-filter="Sopas">Ver las sopas <svg><use href="#go"/></svg></a></div></div></section>
+<section id="contacto"><div class="wrap info">
+<div><span class="eyebrow">Contacto</span><h2>¿Qué se te <em>antoja?</em></h2><a class="pill" target="_blank" rel="noopener" id="chat"><svg><use href="#whats"/></svg>Escríbenos por WhatsApp</a><p id="phone"></p></div>
+<div class="faq">
+<details><summary>¿Cómo hago mi pedido?</summary><p>Elige el tamaño de cada plato y añade tus acompañamientos. Abre Mi pedido, revisa las cantidades y continúa en WhatsApp. Envíanos el mensaje para confirmar disponibilidad y horario.</p></details>
+<details><summary>¿Hay delivery y recojo?</summary><p>Elige delivery o recojo en Mi pedido. Confirmamos por WhatsApp la cobertura en Lima, el costo de envío o el punto de recojo antes de preparar tu comida.</p></details>
+<details><summary>¿Puedo cambiar algún ingrediente?</summary><p>Cuéntanos lo que necesitas en la nota del pedido. Si tienes alguna alergia, consúltanos antes de pedir para revisar los ingredientes y la preparación.</p></details></div>
+</div></section></main>
+<footer><div class="wrap row"><span>© 2026 Recreo IRodrigo</span><span>Desarrollado por <b>IRodrigo Jara</b></span><a href="#inicio">Volver arriba ↑</a></div></footer>
+<dialog id="details" aria-labelledby="dTitle"><button class="circle x" data-close aria-label="Cerrar"><svg><use href="#close"/></svg></button><form id="builder"></form></dialog>
+<dialog id="drawer" aria-labelledby="drawerTitle">
+<div class="row drawerHead"><h2 id="drawerTitle">Mi pedido</h2><button class="circle" data-close aria-label="Cerrar"><svg><use href="#close"/></svg></button></div>
+<form id="orderForm">
+<div class="scroll"><div id="lines"></div>
+<div id="delivery"><h3>¿Cómo lo recibes?</h3>
+<div class="types"><label><input id="enviar" checked type="radio" name="modalidad" value="Delivery">Delivery</label><label><input id="recojo" type="radio" name="modalidad" value="Recojo">Recojo</label></div>
+<label class="field">Nombre<input name="name" maxlength="65" required autocomplete="given-name" placeholder="Tu nombre"></label>
+<label class="field" id="address">Dirección y distrito<input name="where" maxlength="150" required autocomplete="street-address" placeholder="Calle, número y distrito"></label>
+<label class="field">Nota opcional<textarea name="note" maxlength="180" rows="2" placeholder="Indicaciones para tu pedido"></textarea></label>
+</div></div>
+<div id="confirm"><div class="row"><strong>Subtotal</strong><strong id="sum"></strong></div><p id="fee"></p><button class="pill"><svg><use href="#whats"/></svg>Continuar en WhatsApp</button></div>
+</form>
+</dialog>
+<canvas id="fx" aria-hidden="true"></canvas><div id="toast" role="status"></div><div id="live" class="sr" aria-live="polite"></div>
+</body></html>

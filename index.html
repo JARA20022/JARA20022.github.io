@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#171411">
+  <meta name="description" content="Portafolio de Ivan Rodrigo Jara Ayala, estudiante de Diseño y Desarrollo de Software en TECSUP, Lima. Proyectos web interactivos y desarrollo móvil.">
+  <meta name="author" content="Ivan Rodrigo Jara Ayala">
+  <title>Ivan Rodrigo Jara Ayala · Portafolio</title>
+  <link rel="icon" href="assets/monograma.svg">
+  <link rel="preload" href="assets/fonts/sora.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/lima.webp" as="image" media="(min-aspect-ratio: 901/1000)">
+  <link rel="preload" href="assets/lima-movil.webp" as="image" media="(max-aspect-ratio: 9/10)">
+  <link rel="stylesheet" href="css/estilos.css?v=7">
+  <link rel="stylesheet" href="css/costa.css">
+  <script>try {if(localStorage.getItem('ij-tema')==='claro')document.documentElement.dataset.tema='claro'}catch{}</script>
+  <script src="js/datos.js?v=7" defer></script>
+  <script src="js/costa.js" defer></script>
+  <script src="js/portfolio.js?v=7" defer></script>
+</head>
+<body>
+  <svg aria-hidden="true" width="0" height="0" class="symbols" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></symbol>
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.3"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M20.7 14A9 9 0 1 1 10 3.3 7.5 7.5 0 0 0 20.7 14Z"/></symbol>
+    <symbol id="cv" viewBox="0 0 24 24"><path d="M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3M12 3v12m-5-5 5 5 5-5"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.75"/></symbol>
+    <symbol id="in" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M20.5 2h-17A1.5 1.5 0 0 0 2 3.5v17A1.5 1.5 0 0 0 3.5 22h17a1.5 1.5 0 0 0 1.5-1.5v-17A1.5 1.5 0 0 0 20.5 2ZM8 19H5V9.5h3ZM6.5 8a1.75 1.75 0 1 1 0-3.5 1.75 1.75 0 0 1 0 3.5ZM19 19h-3v-5.2c0-2.9-3.3-2.7-3.3 0V19h-3V9.5h2.9v1.3c1.3-2.4 6.4-2.6 6.4 2.3Z"/></symbol>
+    <symbol id="wa" viewBox="0 0 24 24"><path d="M3.8 16.4a9.5 9.5 0 1 1 3.7 3.7L2 22Z"/><path fill="currentColor" stroke="none" d="M8.1 6.9c-.8.3-1.7 1.6-1.4 3.1.7 3 4.4 6.7 7.4 7.1 2 .3 3.5-1.1 3.4-2.5-.2-.3-2.7-1.6-3-1.5-.5.2-.9 1.4-1.6 1.3-.9-.3-3-1.9-3.5-3.2-.1-.6 1.1-1.2.9-1.9l-1-2.3c-.2-.3-.9-.3-1.2-.1Z"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="3"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="m7 4 12 8-12 8Z" fill="currentColor"/></symbol>
+    <symbol id="screen" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M12 17v4m-5 0h10"/></symbol>
+    <symbol id="phone" viewBox="0 0 24 24"><rect x="5" y="1.8" width="14" height="20.4" rx="2.6"/><path d="M11 19h2"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+    <symbol id="send" viewBox="0 0 24 24"><path d="m3 10 18-7-7 18-3.6-7.4L3 10Zm7.4 3.6L21 3"/></symbol>
+  </svg>
+  <a href="#contenido" class="skip">Ir al contenido</a>
+  <header id="header">
+    <div class="wrap top">
+      <a class="brand" href="#inicio" aria-label="Ivan Jara, inicio"><img alt="" src="assets/monograma.svg"></a>
+      <nav id="nav" aria-label="Principal">
+        <a href="#inicio" aria-current="location">Inicio</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <div class="tools">
+        <button class="iconButton" id="theme" aria-label="Activar modo claro"><svg><use href="#sun"/></svg></button>
+        <a class="btn cv" href="assets/Ivan-Jara-CV.pdf" download>Descargar CV<svg><use href="#down"/></svg></a>
+        <button class="iconButton" id="hamb" aria-controls="nav" aria-expanded="false" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <main id="contenido">
+    <section id="inicio" aria-label="Presentación">
+      <svg width="0" height="0" class="siluetas" aria-hidden="true">
+        <defs>
+          <!-- Contornos en coordenadas de las dos fotografías. -->
+          <clipPath id="silueta" clipPathUnits="objectBoundingBox">
+            <path transform="scale(.000598086 .001062699)" d="M0 313H106V391H208V377H222V372H239V368H250V372H265V378H275V384H280V443H321V450H328V441H335V435H340V433H346V436H352V446H358V429H364V422H374V420H382V423H389V440H395V464H403V459H411V440H420V432H429V435H435V464H447V441H464V469H477V464H498V482H511V473H525V477H542V468H567V475H581V470H599V476H626V483L688 488L732 496L744 504L738 484L736 474L735 461L736 453L734 446L739 444L739 435Q739 424 753 425L758 419Q758 405 774 411Q784 390 803 393L811 399Q815 387 824 397L833 397Q854 389 855 405L876 407L878 416Q890 415 896 423L903 434L901 439Q908 446 900 456L895 469L891 476L890 493L900 502L934 495L1100 501L1278 495L1307 482L1333 478L1360 483L1390 479L1672 535V941H0Z"/>
+          </clipPath>
+          <clipPath id="siluetaVertical" clipPathUnits="objectBoundingBox">
+            <path transform="scale(.001062699 .000598086)" d="M0 799L30 795V753H44V748H51V744H65V747H73V752H103V757H110L114 853H120V794H137V787H148V792H158V797H165V842L190 836L221 852L222 826L232 825L232 820H242V824H248V856L255 851V841H264V836H270V841H276V868L298 867L324 861L339 872L361 877L395 885L391 866L395 862L390 859L392 849L395 844L392 839L396 824L409 820Q409 805 426 811Q442 784 457 799Q464 784 473 799Q496 788 501 806Q516 798 521 814L531 817L533 825Q545 830 541 850L533 863L529 881L611 890L694 867L782 880L941 911V1672H0Z"/>
+          </clipPath>
+        </defs>
+      </svg>
+      <div class="escena" aria-hidden="true">
+        <picture class="paisaje">
+          <source media="(max-aspect-ratio: 9/10)" srcset="assets/lima-movil.webp">
+          <img src="assets/lima.webp" alt="" fetchpriority="high" draggable="false">
+        </picture>
+        <div class="rotulo">
+          <span>Portafolio <i>/</i> 2026</span>
+          <!-- Rotulación original trazada a escala para mantener el diseño en cualquier resolución. -->
+          <svg class="nombre" viewBox="0 0 1016 310" preserveAspectRatio="none" focusable="false">
+            <path d="M0 0H46V310H0Z M51 0H98L117 206L137 0H181L142 310H90Z"/>
+            <path id="letra-a" fill-rule="evenodd" d="M186 310L228 0H279L322 310H275L269 249H236L230 310ZM240 206H265L253 83Z"/>
+            <path d="M326 310V0H369L416 171V0H457V310H416L367 131V310Z"/>
+            <path d="M545 0H591V257Q591 310 538 310H500V196H536V255Q536 263 541 263Q545 263 545 255Z"/>
+            <use href="#letra-a" x="418"/>
+            <path fill-rule="evenodd" d="M746 0H804Q858 0 858 53V124Q858 155 835 165L873 310H825L794 176H792V310H746ZM792 41V133H799Q813 133 813 116V59Q813 41 799 41Z"/>
+            <use href="#letra-a" x="694"/>
+          </svg>
+        </div>
+        <picture class="paisaje primerPlano">
+          <source media="(max-aspect-ratio: 9/10)" srcset="assets/lima-movil.webp">
+          <img src="assets/lima.webp" alt="" draggable="false">
+        </picture>
+      </div>
+      <div class="presentacion">
+        <div class="bioInicio">
+          <h1>Ivan Rodrigo Jara Ayala</h1>
+          <p>Estudiante de Diseño y Desarrollo de Software<br>TECSUP · Lima, Perú</p>
+          <div class="acciones">
+            <a href="#proyectos">Ver proyectos <svg><use href="#out"/></svg></a>
+            <a href="#contacto">Hablemos <svg><use href="#out"/></svg></a>
+          </div>
+        </div>
+        <div class="derecha">
+          <span class="ubicacion"><svg><use href="#pin"/></svg>Lima, Perú</span>
+          <div class="redes">
+            <a data-github aria-label="GitHub de Ivan" title="GitHub"><img src="assets/icons/github.svg" alt=""></a>
+            <a data-linkedin aria-label="LinkedIn de Ivan" title="LinkedIn"><svg><use href="#in"/></svg></a>
+            <a data-whatsapp aria-label="WhatsApp de Ivan" title="WhatsApp"><svg><use href="#wa"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="wrap content bio" id="sobre-mi">
+      <div class="portrait">
+        <img src="assets/ivan.jpg" alt="Ivan Jara mirando el mar desde la costa de Lima" width="460" height="460" loading="lazy">
+        <span><svg><use href="#pin"/></svg> Lima, Perú</span>
+      </div>
+      <div>
+        <div class="eyebrow">Sobre mí</div>
+        <h2>Del diseño <span class="shine">al código.</span></h2>
+        <p>Soy Ivan Rodrigo Jara Ayala, estudiante de Diseño y Desarrollo de Software en TECSUP, Lima. Me interesa tanto lo que una persona ve en pantalla como lo que pasa detrás de cada botón.</p>
+        <p>En mis proyectos web trabajo con JavaScript y React. Para Android uso Kotlin, y para conectar aplicaciones con bases de datos uso Java, Python y SQL.</p>
+        <div class="bioLink"><a data-github class="inline"><img src="assets/icons/github.svg" alt=""> JARA20022 <svg><use href="#out"/></svg></a><a data-linkedin class="inline"><svg><use href="#in"/></svg> LinkedIn <svg><use href="#out"/></svg></a></div>
+      </div>
+    </section>
+    <section id="proyectos" class="projects">
+      <div class="wrap content">
+        <div class="eyebrow" id="projectCount" role="status" aria-atomic="true">13 proyectos</div>
+        <div class="sectionTitle"><h2>Proyectos <span class="shine">destacados.</span></h2>
+          <a data-github class="inline"><img src="assets/icons/github.svg" alt=""> Ver GitHub <svg><use href="#out"/></svg></a>
+        </div>
+        <div id="works"></div>
+      </div>
+    </section>
+    <section id="habilidades" class="wrap content">
+      <div class="eyebrow">Habilidades</div>
+      <h2>Tecnologías <span class="shine">que uso.</span></h2>
+      <div class="filters" aria-label="Filtrar tecnologías" role="group"></div>
+      <div id="skills"></div>
+    </section>
+    <section class="wrap content" id="certificados" hidden>
+      <div class="eyebrow">Formación</div>
+      <h2>Mis <span class="shine">certificados.</span></h2><div id="diplomas"></div>
+    </section>
+    <section id="contacto">
+      <div class="wrap content contact">
+        <div>
+          <div class="eyebrow">Contacto</div>
+          <h2>¿Tienes una idea?<br><span class="shine">Hablemos.</span></h2>
+          <p>Cuéntame qué quieres crear o escríbeme para conversar sobre una oportunidad de trabajo.</p>
+          <div class="contactLinks">
+            <a data-linkedin class="inline"><svg><use href="#in"/></svg> LinkedIn <svg><use href="#out"/></svg></a>
+            <a data-whatsapp class="inline"><svg><use href="#wa"/></svg> WhatsApp <svg><use href="#out"/></svg></a>
+          </div>
+        </div>
+        <form id="contactForm">
+          <label for="nombre">Tu nombre</label>
+          <input id="nombre" name="nombre" autocomplete="name" required maxlength="60" placeholder="Nombre y apellido">
+          <label for="mensaje">Tu mensaje</label>
+          <textarea id="mensaje" required maxlength="900" rows="4" placeholder="Me gustaría conversar sobre..."></textarea>
+          <button class="btn primary" type="submit"><svg><use href="#wa"/></svg> Continuar en WhatsApp <svg><use href="#out"/></svg></button>
+          <small>Podrás revisar el mensaje antes de enviarlo.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap"><span>© 2026 · Diseñado y desarrollado por <b>IRodrigo Jara</b></span><a href="#inicio">Volver arriba <svg><use href="#down"/></svg></a></div></footer>
+  <dialog id="viewer" aria-labelledby="demoTitle">
+    <div class="toolbar">
+      <strong id="demoTitle"></strong>
+      <div class="sizes">
+        <button class="iconButton" data-size="desktop" aria-label="Escritorio" title="Escritorio"><svg><use href="#screen"/></svg></button>
+        <button class="iconButton" data-size="mobile" aria-label="Celular" title="Celular"><svg><use href="#phone"/></svg></button>
+      </div>
+      <a id="external" class="inline" target="_blank" rel="noopener" aria-label="Abrir demo en otra pestaña"><span>Abrir aparte</span><svg><use href="#out"/></svg></a>
+      <button id="dismiss" class="iconButton" aria-label="Cerrar demo"><svg><use href="#close"/></svg></button>
+    </div>
+    <div id="preview"></div>
+  </dialog>
+</body>
+</html>
