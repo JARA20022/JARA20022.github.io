@@ -19,7 +19,3 @@ Las demos usan datos de ejemplo. EcoPago muestra una simulación web de la aplic
 ## Desarrollo local
 
 Abre `index.html` en un navegador o ejecuta `python -m http.server 8000` en la raíz del proyecto. El catálogo del portafolio está en `js/datos.js`. Cada demo tiene sus propios archivos en `proyectos/`.
-
-## Créditos
-
-Rodri Burger y Tapioca Boba Love adaptan recursos de las referencias de Mauricio Arias. Las licencias de fuentes e iconos se incluyen en las carpetas correspondientes.
