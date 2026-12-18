@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f6f4">
+  <meta name="description" content="Explora la colección de autos de Rodri Motors. Compara deportivos y SUV, estima tus cuotas en dólares y prepara una consulta por WhatsApp. Demo de Ivan Jara.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'self'; style-src 'self' 'unsafe-inline'">
+  <title>Rodri Motors · Autos deportivos y SUV en Lima</title>
+  <link rel="canonical" href="https://jara20022.github.io/proyectos/rodrimotors/">
+  <link rel="icon" href="marca.svg">
+  <link rel="preload" href="../../assets/fonts/sora.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="img/g63.webp" as="image">
+  <link rel="stylesheet" href="motors.css">
+  <script defer src="motors.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+  <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="heart" viewBox="0 0 24 24"><path d="M12 21S2 15 2 8.6C2 3 8 1 12 6c4-5 10-3 10 2.6C22 15 12 21 12 21Z"/></symbol>
+  <symbol id="dial" viewBox="0 0 24 24"><path d="M3 19a10 10 0 1 1 18 0H3Zm9-15v3M5 7l2 2m10 0 2-2m-7 9 4-6"/><circle cx="12" cy="16" r="1"/></symbol>
+  <symbol id="time" viewBox="0 0 24 24"><circle cx="12" cy="14" r="8.5"/><path d="M9 2h6m-3 0v3m6 2 2-2m-8 9 4-4"/></symbol>
+  <symbol id="engine" viewBox="0 0 24 24"><path d="M5 8h3l2-3h5l2 3h2v3h3v7h-3v-2h-2l-2 3H9l-3-3H4V8h1Zm-4 1v7m0-4h3M9 2h7m-4 0v3"/></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+  <symbol id="compare" viewBox="0 0 24 24"><path d="M3 8h17l-4-4m5 12H4l4 4"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+  <symbol id="whats" viewBox="0 0 24 24"><path d="M21.6 11.7a9.6 9.6 0 0 1-14 8.5L2 22l1.6-5.6a9.6 9.6 0 1 1 18-4.7Z"/><path fill="currentColor" stroke="none" d="M7 7q1-1 2-.4l1.2 2.8-1 1.3q1.2 2.7 4 3.6l1.2-1.6 3 1.5q.2 2.6-2.3 2.9Q10 17 7 11q-1.4-2.3 0-4"/></symbol>
+</svg>
+<header>
+  <div class="bar wrap">
+    <a href="#inicio" class="logo" aria-label="Rodri Motors, inicio"><img src="marca.svg" alt="" width="46" height="34"><b>RODRI<span>MOTORS</span></b></a>
+    <nav id="nav" aria-label="Principal">
+      <a href="#inicio" aria-current="page">Inicio</a><a href="#catalogo">Catálogo</a>
+      <button data-action="compare">Comparar <i id="count"></i></button><button data-action="finance">Financiamiento</button>
+    </nav>
+    <div class="tools">
+      <button class="circle" id="favs" data-action="favorites" aria-label="Favoritos"><svg><use href="#heart"/></svg><i id="saved"></i></button>
+      <button class="pill black" data-action="contact">Contacto <svg><use href="#out"/></svg></button>
+      <button class="circle" id="menu" aria-controls="nav" aria-expanded="false" aria-label="Menú"><svg><path d="M2 8h20M2 16h20"/></svg></button>
+    </div>
+  </div>
+</header>
+<main>
+  <section id="inicio" aria-label="Vehículos destacados" aria-roledescription="carrusel">
+    <div class="runway"></div>
+    <div class="wrap showroom">
+      <div class="stage">
+        <div class="art">
+          <div class="speed"><div class="stripes"><i></i><i></i><i></i></div></div>
+          <button class="vehicle" data-action="details" aria-label="Ampliar vehículo"><img id="mainPhoto" src="img/g63.webp" fetchpriority="high" alt="Mercedes-AMG G 63 negro" width="1536" height="1024" draggable="false"></button>
+          <button class="spot" data-action="spot" aria-label="Detalle del motor"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></button>
+          <button class="spot wheel" data-action="spot" aria-label="Detalle de la tracción"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></button>
+          <div id="tip" role="status" hidden></div>
+        </div>
+        <div class="copy" aria-live="polite" aria-atomic="true">
+          <div class="eyebrow" id="make">Mercedes-AMG</div>
+          <h1 id="model">G 63</h1>
+          <div class="price" id="price">Desde <strong>US$ 219,900</strong></div>
+          <div class="metrics" id="stats"></div>
+          <div class="actions">
+            <button class="pill black" data-action="details">Ver vehículo <svg><use href="#out"/></svg></button>
+            <button class="circle" id="like" data-action="save" aria-label="Guardar favorito"><svg><use href="#heart"/></svg></button>
+          </div>
+        </div>
+      </div>
+      <button class="replay" data-action="assemble"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11a9 9 0 1 1 2 7M3 4v7h7"/></svg> Repetir animación</button>
+      <div class="rail">
+        <div class="step">
+          <button class="circle prev" data-action="prev" aria-label="Vehículo anterior"><svg><use href="#arrow"/></svg></button>
+          <button class="circle" data-action="next" aria-label="Vehículo siguiente"><svg><use href="#arrow"/></svg></button>
+          <span id="num">01</span><div class="track"><div></div></div><span>06</span>
+        </div>
+        <div id="thumbs" aria-label="Seleccionar vehículo" role="group"></div>
+      </div>
+    </div>
+    <canvas id="dust" aria-hidden="true"></canvas>
+  </section>
+  <section class="wrap catalog" id="catalogo">
+    <div class="eyebrow">Colección 2026</div>
+    <div class="row"><h2>Catálogo</h2><label class="search"><svg aria-hidden="true"><use href="#search"/></svg><input id="query" type="search" placeholder="Buscar marca o modelo" aria-label="Buscar marca o modelo"></label></div>
+    <div class="row filters"><div id="types" role="group" aria-label="Tipo de vehículo"></div>
+      <select id="sort" aria-label="Ordenar vehículos"><option value="default">Destacados</option><option value="asc">Menor precio</option><option value="desc">Mayor precio</option><option value="hp">Mayor potencia</option></select>
+    </div>
+    <div id="cards"></div>
+    <p class="note">Catálogo de demostración. Los precios, las imágenes y las fichas son ilustrativos. Confirma las condiciones antes de realizar una compra.</p>
+  </section>
+  <section class="dark"><div class="wrap row"><div><div class="eyebrow">Atención personalizada</div><h2>¿Cuál quieres probar?</h2></div><button class="pill lime" data-action="contact">Hablar por WhatsApp <svg><use href="#whats"/></svg></button></div></section>
+</main>
+<footer class="wrap row"><b>Rodri Motors · Lima, Perú</b><a href="#inicio">Volver al inicio ↑</a></footer>
+<dialog aria-labelledby="title"><button class="circle exit" aria-label="Cerrar" data-action="close"><svg><use href="#close"/></svg></button><div id="content"></div></dialog>
+<button class="pill black" id="tray" data-action="compare" hidden></button>
+<div id="status" role="status"></div>
+</body>
+</html>

@@ -60,7 +60,7 @@
   .rotulo span{font-size:clamp(12px,1.4vw,20px)}
 }
 @media(max-aspect-ratio:9/10){
-  .paisaje{top:-12%;width:100%;width:max(100%,49cqh);height:112%}
+  .paisaje{top:-12%;width:100%;width:max(100%,63.04cqh);height:112%}
   .primerPlano{clip-path:url(#siluetaVertical)}
   .rotulo{width:88%;left:6%;top:22.7%;height:20.7%}
   .rotulo span{font-size:clamp(10px,2.3vw,16px);letter-spacing:.45em}
@@ -109,4 +109,4 @@
 }
 @media(prefers-reduced-motion:reduce){.escena,.rotulo{transition:none}}
 @media(min-width:941px) and (max-width:1090px){nav{gap:2.25vw;left:47%}.top .cv{font-size:.82rem}}
-@media(max-aspect-ratio:9/10) and (min-width:700px){.paisaje{height:135%;top:-23%}.rotulo{top:20%;height:23%}}
+@media(max-aspect-ratio:9/10) and (min-width:700px){.paisaje{height:135%;top:-23%;width:max(100%,76cqh)}.rotulo{top:20%;height:23%}}

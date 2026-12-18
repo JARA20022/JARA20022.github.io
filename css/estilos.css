@@ -1,7 +1,7 @@
-@font-face{font-family:Sora;src:url(../assets/fonts/sora.ttf);font-weight:100 800;font-display:swap}
-@font-face{font-family:Inter;src:url(../assets/fonts/Inter400.ttf);font-weight:400;font-display:swap}
-@font-face{font-family:Inter;src:url(../assets/fonts/Inter500.ttf);font-weight:500;font-display:swap}
-@font-face{font-family:Plex;src:url(../assets/fonts/ibmplexmono.ttf);font-weight:500;font-display:swap}
+@font-face{font-family:Sora;src:url(../assets/fonts/sora.woff2);font-weight:100 800;font-display:swap}
+@font-face{font-family:Inter;src:url(../assets/fonts/Inter400.woff2);font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(../assets/fonts/Inter500.woff2);font-weight:500;font-display:swap}
+@font-face{font-family:Plex;src:url(../assets/fonts/ibmplexmono.woff2);font-weight:500;font-display:swap}
 :root {
   color-scheme:dark; --bg:#131210; --night:#10100e; --text:#fff9f0; --muted:#c6c0b6; --acento:#f3bc82;
   --panel:#1e1c19; --thin:#ffffff1c; --line:#ffffff38; --trans:#29241f9c; --nav:#161410ed;

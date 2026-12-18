@@ -76,7 +76,7 @@
   }
   window.addEventListener('message', event=>{
     const frame=preview.firstElementChild;
-    if(!modal.open||!frame||event.source!==frame.contentWindow||event.data?.type!=='plugin-preview')return;
+    if(event.origin!==location.origin||!modal.open||!frame||event.source!==frame.contentWindow||event.data?.type!=='plugin-preview')return;
     const plugin=DATOS.proyectos.find(p=>p.categoria==='Plugins'&&p.nombre===event.data.name);
     if(!plugin)return;
     $('#demoTitle').textContent=plugin.nombre;
@@ -91,7 +91,7 @@
     }
   };
   modal.addEventListener('close',()=>preview.replaceChildren());
-  const groups=['Todos','Tienda','Móvil','Sistemas','Plugins','Gastronomía'];
+  const groups=['Todos','Tienda','Móvil','Sistemas','Gastronomía','Plugins'];
   const picker=document.createElement('div');picker.className='projectPicker';
   picker.setAttribute('role','group');picker.setAttribute('aria-label','Filtrar proyectos');
   $('#works').before(picker);
@@ -145,7 +145,7 @@
     $('#works').append(card);
     const slot=$('.snapshot',card);
     if(p.imagen){
-      const img=new Image();img.src=p.imagen;img.alt='';img.loading='lazy';slot.append(img);
+      const img=new Image();img.loading="lazy";img.src=p.imagen;img.alt='';slot.append(img);
     }else{
       slot.dataset.label='Vista previa de '+p.nombre;
       slot.dataset.src=p.demo;cards.observe(slot);sizes.observe(slot);
@@ -168,7 +168,7 @@
   function filter(cat){
     $$('.filters button').forEach(b=>b.setAttribute('aria-pressed',String(cat===b.textContent)));
     $('#skills').innerHTML=DATOS.habilidades.filter(s=>cat==='Todas'||cat===s[2]).map(([name,icon],i)=>
-      '<div class="tech" style="animation-delay:'+Math.min(i*22,160)+'ms"><img aria-hidden="true" src="assets/icons/'+icon+'.svg" alt="'+icon+'">'+name+'</div>').join('');
+      '<div class="tech" style="animation-delay:'+Math.min(i*22,160)+'ms"><img loading="lazy" aria-hidden="true" src="assets/icons/'+icon+'.svg" alt="'+icon+'">'+name+'</div>').join('');
   }
   for(const cat of cats){
     const btn=document.createElement('button');btn.textContent=cat;btn.onclick=()=>filter(cat);$('.filters').append(btn);
